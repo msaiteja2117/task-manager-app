@@ -1,0 +1,87 @@
+[
+    {
+      "id": 1,
+      "text": "Finish React project documentation",
+      "completed": false,
+      "createdAt": "2024-06-01T10:00:00.000Z",
+      "dueDate": "2024-06-10",
+      "category": "Work",
+      "priority": "High",
+      "subtasks": [
+        { "id": 101, "description": "Write README", "completed": true },
+        { "id": 102, "description": "Add API usage section", "completed": false }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Buy groceries for the week",
+      "completed": false,
+      "createdAt": "2024-06-02T12:00:00.000Z",
+      "dueDate": "2024-06-08",
+      "category": "Personal",
+      "priority": "Medium",
+      "subtasks": [
+        { "id": 201, "description": "Milk", "completed": true },
+        { "id": 202, "description": "Eggs", "completed": false },
+        { "id": 203, "description": "Bread", "completed": false }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Prepare for team meeting",
+      "completed": true,
+      "createdAt": "2024-06-03T09:00:00.000Z",
+      "dueDate": "2024-06-05",
+      "category": "Work",
+      "priority": "Low",
+      "subtasks": [
+        { "id": 301, "description": "Create agenda", "completed": true },
+        { "id": 302, "description": "Send invites", "completed": true }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Doctor appointment",
+      "completed": false,
+      "createdAt": "2024-06-04T15:00:00.000Z",
+      "dueDate": "2024-06-07",
+      "category": "Health",
+      "priority": "High",
+      "subtasks": []
+    },
+    {
+      "id": 5,
+      "text": "Read a new book",
+      "completed": false,
+      "createdAt": "2024-06-05T18:00:00.000Z",
+      "dueDate": "2024-06-30",
+      "category": "Personal",
+      "priority": "Low",
+      "subtasks": [
+        { "id": 501, "description": "Choose a book", "completed": false }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Renew car insurance",
+      "completed": false,
+      "createdAt": "2024-06-06T11:00:00.000Z",
+      "dueDate": "2024-06-15",
+      "category": "Finance",
+      "priority": "Medium",
+      "subtasks": []
+    },
+    {
+      "id": 7,
+      "text": "Plan summer vacation",
+      "completed": false,
+      "createdAt": "2024-06-07T14:00:00.000Z",
+      "dueDate": "2024-07-01",
+      "category": "Personal",
+      "priority": "Medium",
+      "subtasks": [
+        { "id": 701, "description": "Book flights", "completed": false },
+        { "id": 702, "description": "Reserve hotel", "completed": false }
+      ]
+    }
+  ]
